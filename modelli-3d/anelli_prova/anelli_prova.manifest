@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "author": "Andrea Podo",
+    "description": {
+        "": "Anelli di prova per trovare il diametro giusto del porta-pinne"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

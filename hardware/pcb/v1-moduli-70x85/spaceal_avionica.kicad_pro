@@ -1,0 +1,25 @@
+{
+  "board": {
+    "design_settings": {}
+  },
+  "meta": {
+    "filename": "spaceal_avionica.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.3,
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "sheets": [],
+  "text_variables": {}
+}

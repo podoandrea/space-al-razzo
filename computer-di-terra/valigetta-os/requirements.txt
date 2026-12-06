@@ -1,0 +1,3 @@
+# Dipendenze dello schermo della valigetta (os-v0.2)
+# Sul Raspberry Pi NON usare questo file: installa.sh usa i pacchetti apt.
+pygame

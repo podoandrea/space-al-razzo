@@ -1,0 +1,16 @@
+SPACE AL - scheda avionica v3 (56 x 46 mm, 2 strati) - file del 16 novembre 2026
+
+Gerber_spaceal_avionica_2026-11-16.zip   file di fabbricazione del PCB (da caricare cosi' com'e')
+BOM_..._2026-11-16.csv                   lista dei componenti
+PickAndPlace_..._2026_11_16.csv          posizioni dei componenti per il montaggio
+scheda_v3_3d.jpg, scheda_v3_piste.jpg    immagini della scheda
+COSTI.md                                 stima dei costi
+
+DA SAPERE PRIMA DI ORDINARE
+- Solo U3 (MS5611, C15639), U4 (ADXL375, C579466) e J8 (slot microSD TF-01A,
+  C91145) hanno il codice LCSC nella BOM. Agli altri componenti il codice va
+  assegnato (in EasyEDA: Tools > Device Standardization) se si fa montare la scheda.
+- I collegamenti dei piedini di U3 e U4 non sono stati verificati uno per uno.
+- MS5611 e ADXL375 hanno i contatti sotto il chip: non si saldano col saldatore.
+- Il modulo nRF24L01, i connettori, il buzzer e il ponticello sono a foro passante
+  e si saldano a mano.

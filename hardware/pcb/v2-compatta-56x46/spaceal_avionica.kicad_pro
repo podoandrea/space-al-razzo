@@ -1,0 +1,54 @@
+{
+  "board": {
+    "design_settings": {}
+  },
+  "meta": {
+    "filename": "spaceal_avionica.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "name": "Potenza",
+        "clearance": 0.25,
+        "track_width": 1.2,
+        "via_diameter": 1.0,
+        "via_drill": 0.5
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Potenza",
+        "pattern": "SERVO_V"
+      },
+      {
+        "netclass": "Potenza",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Potenza",
+        "pattern": "VIN"
+      },
+      {
+        "netclass": "Potenza",
+        "pattern": "V9"
+      },
+      {
+        "netclass": "Potenza",
+        "pattern": "BAT9"
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "sheets": [],
+  "text_variables": {}
+}

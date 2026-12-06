@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "author": "Andrea Podo",
+    "description": {
+        "": "Sgancio del paracadute SPACE AL: baia, fondo, pistone e ogiva (molla + perno + servo)"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

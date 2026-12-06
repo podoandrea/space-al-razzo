@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "author": "Andrea Podo",
+    "description": {
+        "": "Porta-pinne modulare SPACE AL: manicotto con guide a T e pinne sostituibili"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

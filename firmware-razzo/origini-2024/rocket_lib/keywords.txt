@@ -1,0 +1,22 @@
+###########################################
+# Syntax Coloring Map For Rocket
+###########################################
+
+###########################################
+# Datatypes (KEYWORD1)
+###########################################
+
+MeteoLabBeacon	KEYWORD1	MeteoLabBeacon
+
+###########################################
+# Methods and Functions (KEYWORD2)
+###########################################
+
+ComputeFallAcceleration KEYWORD2
+isFreeFall  KEYWORD2	
+
+###########################################
+# Constants (LITERAL1)
+###########################################
+
+buffer	LITERAL1

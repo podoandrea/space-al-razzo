@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Storico dei lanci registrato sulla valigetta (dati locali)
+computer-di-terra/valigetta-os/lanci/
+computer-di-terra/valigetta-raspberry/lanci/

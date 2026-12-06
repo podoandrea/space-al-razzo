@@ -1,0 +1,10 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "script",
+    "author": "Andrea Podo",
+    "description": {
+        "": "Porta-pinne del razzo SPACE AL: manicotto con 3 pinne trapezoidali, esporta l'STL"
+    },
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}
